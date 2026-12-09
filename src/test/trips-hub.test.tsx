@@ -18,6 +18,21 @@ describe("Central de viagens sem conexão", () => {
     fireEvent.click(screen.getByRole("button",{name:"Viagens realizadas"}));
     expect(screen.getByText("As melhores lembranças vão morar aqui")).toBeInTheDocument();
   });
+  it("busca viagens sem exigir acentos e oferece estado vazio", async () => {
+    vi.stubEnv("VITE_SUPABASE_URL", "");
+    vi.stubEnv("VITE_SUPABASE_PUBLISHABLE_KEY", "");
+    vi.stubEnv("VITE_SUPABASE_ANON_KEY", "");
+    vi.useFakeTimers({ toFake: ["Date"] });
+    vi.setSystemTime(new Date("2026-12-09T15:00:00Z"));
+    const { TripsHub } = await import("../components/trips-hub");
+    render(<TripsHub />);
+    const search=screen.getByRole("textbox",{name:"Buscar viagens"});
+    fireEvent.change(search,{target:{value:"sao jose"}});
+    expect(screen.getByText("São José do Rio Preto")).toBeInTheDocument();
+    expect(screen.queryByText("Cianorte e Maringá")).not.toBeInTheDocument();
+    fireEvent.change(search,{target:{value:"xyz"}});
+    expect(screen.getByText("Nenhuma viagem encontrada")).toBeInTheDocument();
+  });
   it("move viagens encerradas para o histórico", async () => {
     vi.stubEnv("VITE_SUPABASE_URL", "");
     vi.stubEnv("VITE_SUPABASE_PUBLISHABLE_KEY", "");
