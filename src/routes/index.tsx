@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowUpRight, ArrowRight, MessageCircle, Instagram, MapPin, ShoppingBag, Shirt, Truck, Handshake, Menu, X, ChevronDown, CheckCircle2, Sparkles, Plane } from "lucide-react";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { TripsHub, AdminPanel } from "../components/trips-hub";
 
 const contacts = [
@@ -34,6 +34,9 @@ export const Route = createFileRoute("/")({
 function Brand() {return <a className="pt-brand" href="#inicio" aria-label="Paranatur — início"><span className="pt-wordmark"><strong>Parana<span>tur</span></strong><small>PARANÁ TOUR · ASSESSORIA DE MODA</small></span></a>}
 function Index() {
   const [open,setOpen] = useState(false);
+  const [adminOpen,setAdminOpen] = useState(false);
+  useEffect(()=>{if(window.location.hash==="#administracao")setAdminOpen(true)},[]);
+  useEffect(()=>{if(adminOpen)document.getElementById("administracao")?.scrollIntoView({block:"start"})},[adminOpen]);
   return <div className="pt" lang="pt-BR" id="inicio">
     <style>{css}</style>
     <a className="pt-skip" href="#conteudo">Ir para o conteúdo</a>
@@ -50,9 +53,9 @@ function Index() {
       <section id="avaliacoes" className="pt-wrap pt-section pt-review"><div><div className="pt-kicker">05 / CONFIANÇA</div><h2>Quem viaja com a gente<br/> faz parte da nossa história.</h2><p className="pt-lead">Conheça as experiências de clientes e lojistas nas avaliações públicas do Google.</p></div><div className="pt-review-card"><div className="pt-google" aria-label="Google">Google</div><div className="pt-review-title">Avaliações de clientes</div><p>Confira a nota atualizada, os comentários e as experiências de quem já conhece nossa assessoria.</p><a className="pt-btn pt-outline" href={google} target="_blank" rel="noreferrer">Ver avaliações no Google <ArrowUpRight size={19}/></a></div></section>
       <section className="pt-faq pt-section"><div className="pt-wrap pt-faq-grid"><div><div className="pt-kicker">06 / TIRE SUAS DÚVIDAS</div><h2>Perguntas frequentes.</h2></div><div>{questions.map(([q,a])=><details key={q}><summary>{q}<ChevronDown size={20}/></summary><p>{a}</p></details>)}</div></div></section>
       <section className="pt-contact" id="contato"><div className="pt-wrap pt-section"><div className="pt-kicker">VAMOS CONVERSAR?</div><h2>Sua próxima conquista<br/> começa com um olá.</h2><p>Fale diretamente com Tiago e descubra o que a Paraná Tour pode fazer pela sua loja.</p><div className="pt-contact-grid">{contacts.map((c,i)=><a className="pt-contact-card" href={wa(c.number)} key={c.number}><MessageCircle size={28}/><span><small>{c.label}{i===0?" • Novo número":""}</small><strong>{c.display}</strong></span><ArrowUpRight size={22}/></a>)}<a className="pt-contact-card" href={instagram} target="_blank" rel="noreferrer"><Instagram size={28}/><span><small>Instagram</small><strong>@tiagoparanatour</strong></span><ArrowUpRight size={22}/></a></div></div></section>
-    <AdminPanel/>
+    {adminOpen&&<AdminPanel/>}
     </main>
-    <footer className="pt-footer"><div className="pt-wrap"><div className="pt-foot-top"><Brand/><p>Assessoria de moda no atacado, direto da fábrica.<br/>Uberlândia • Minas Gerais • Brasil</p><a href={instagram} target="_blank" rel="noreferrer"><Instagram size={21}/> Instagram</a></div><div className="pt-foot-bottom"><span>© Paranatur — Todos os direitos reservados.</span><a href="#administracao">Área da equipe</a><a href="#inicio">Voltar ao topo ↑</a></div></div></footer>
+    <footer className="pt-footer"><div className="pt-wrap"><div className="pt-foot-top"><Brand/><p>Assessoria de moda no atacado, direto da fábrica.<br/>Uberlândia • Minas Gerais • Brasil</p><a href={instagram} target="_blank" rel="noreferrer"><Instagram size={21}/> Instagram</a></div><div className="pt-foot-bottom"><span>© Paranatur — Todos os direitos reservados.</span><a href="#administracao" onClick={()=>setAdminOpen(true)}>Área da equipe</a><a href="#inicio">Voltar ao topo ↑</a></div></div></footer>
     <a className="pt-float" href={wa()} aria-label="Conversar com Tiago pelo WhatsApp"><MessageCircle size={25}/><span>Fale com Tiago</span></a>
   </div>
 }
