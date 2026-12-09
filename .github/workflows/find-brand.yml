@@ -1,0 +1,30 @@
+name: Localizar marca oficial
+on:
+  push:
+    paths: ['.github/workflows/find-brand.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Inspect official public website header
+        run: |
+          python - <<'PY'
+          import urllib.request, re
+          from html.parser import HTMLParser
+          from urllib.parse import urljoin
+          url = 'https://paranatour.com.br/'
+          request = urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0'})
+          page = urllib.request.urlopen(request, timeout=25).read().decode('utf-8','replace')
+          class Parser(HTMLParser):
+              def handle_starttag(self, tag, attrs):
+                  a=dict(attrs)
+                  if tag=='img' or (tag in ['link','meta'] and re.search('icon|image|logo',str(a),re.I)):
+                      print(tag, str(a)[:1000])
+          Parser().feed(page)
+          for x in re.findall(r'[^"\s<>]{0,160}logo[^"\s<>]{0,120}',page,re.I):
+              print('LOGO:',x[:300])
+          PY
