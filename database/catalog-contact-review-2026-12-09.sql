@@ -1,0 +1,4 @@
+update public.catalog_brands set whatsapp='5544991832033',instagram='https://www.instagram.com/jaquelinebuenopratadebali',website='https://linktr.ee/jaquelinebuenoprata',published=true where id='jaqueline' and mall_id='pmp';
+update public.catalog_brands set whatsapp='5544991736556',instagram='https://www.instagram.com/reccooficial',website='https://linktr.ee/reccooficial',published=true where id='recco' and mall_id='pmp';
+update public.catalog_brands set whatsapp='5547933887269',instagram='https://www.instagram.com/territorialjeansoficial',website='https://linktr.ee/territorialjeansbrusque',published=true where id='review-master-br-territorial' and mall_id='master-br';
+update public.catalog_brands set whatsapp='5547996150445',instagram='https://www.instagram.com/universoperfectway/',website='https://linktr.ee/perfectway',published=true where id='review-master-br-perfectway' and mall_id='master-br';
