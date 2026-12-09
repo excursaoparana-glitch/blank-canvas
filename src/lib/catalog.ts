@@ -100,8 +100,8 @@ export const initialBrands:Brand[] = [
     ],
     "unit": "172–174",
     "whatsapp": "554430132173",
-    "instagram": "",
-    "website": "https://florlinda.com.br/revenda/"
+    "instagram": "https://www.instagram.com/florlindaoficial/",
+    "website": "https://bio.site/florlindaoficial"
   },
   {
     "id": "ramany",
@@ -109,7 +109,9 @@ export const initialBrands:Brand[] = [
     "mallId": "pmp",
     "segments": [
       "Feminina",
-      "Plus size"
+      "Plus size",
+      "Casual",
+      "Clássica"
     ],
     "unit": "145–146",
     "whatsapp": "5544997509704",
@@ -246,8 +248,8 @@ export const initialBrands:Brand[] = [
     ],
     "unit": "67 B/C/D",
     "whatsapp": "5544998610403",
-    "instagram": "",
-    "website": ""
+    "instagram": "https://www.instagram.com/dicollanidenim/",
+    "website": "https://www.grupokapiton.com.br/pages/dicollani-denim"
   },
   {
     "id": "all-jeans",
@@ -340,7 +342,9 @@ export const initialBrands:Brand[] = [
     "mallId": "pmp",
     "segments": [
       "Plus size",
-      "Feminina"
+      "Feminina",
+      "Casual",
+      "Clássica"
     ],
     "unit": "204–205",
     "whatsapp": "5544984511309",
@@ -456,8 +460,8 @@ export const initialBrands:Brand[] = [
     ],
     "unit": "185–186",
     "whatsapp": "5544999533778",
-    "instagram": "",
-    "website": ""
+    "instagram": "https://www.instagram.com/reccorpus_oficial/",
+    "website": "https://linktr.ee/reccorpus_lojas"
   },
   {
     "id": "dent",
@@ -742,10 +746,10 @@ export const initialBrands:Brand[] = [
       "Jeans",
       "Plus size"
     ],
-    "unit": "",
-    "whatsapp": "",
-    "instagram": "",
-    "website": ""
+    "unit": "91–92",
+    "whatsapp": "5517996819891",
+    "instagram": "https://www.instagram.com/dicollanidenim/",
+    "website": "https://www.grupokapiton.com.br/pages/dicollani-denim"
   },
   {
     "id": "divas",
@@ -832,6 +836,169 @@ export const initialBrands:Brand[] = [
     "whatsapp": "",
     "instagram": "https://www.instagram.com/coolhitoficial/",
     "website": "https://linktr.ee/coolhitoficial"
+  },
+  {
+    "id": "ramany-vest",
+    "name": "Ramany",
+    "mallId": "vest",
+    "segments": [
+      "Feminina",
+      "Plus size",
+      "Casual",
+      "Clássica"
+    ],
+    "unit": "251/252",
+    "whatsapp": "",
+    "instagram": "",
+    "website": "https://linktr.ee/ramany"
+  },
+  {
+    "id": "reccorpus-vest",
+    "name": "Reccorpus",
+    "mallId": "vest",
+    "segments": [
+      "Fitness",
+      "Praia"
+    ],
+    "unit": "42/43",
+    "whatsapp": "",
+    "instagram": "https://www.instagram.com/reccorpus_oficial/",
+    "website": "https://linktr.ee/reccorpus_lojas"
+  },
+  {
+    "id": "reccorpus-master-ci",
+    "name": "Reccorpus",
+    "mallId": "master-ci",
+    "segments": [
+      "Fitness",
+      "Praia"
+    ],
+    "unit": "",
+    "whatsapp": "",
+    "instagram": "https://www.instagram.com/reccorpus_oficial/",
+    "website": "https://linktr.ee/reccorpus_lojas"
+  },
+  {
+    "id": "reccorpus-master-br",
+    "name": "Reccorpus",
+    "mallId": "master-br",
+    "segments": [
+      "Fitness",
+      "Praia"
+    ],
+    "unit": "",
+    "whatsapp": "",
+    "instagram": "https://www.instagram.com/reccorpus_oficial/",
+    "website": "https://linktr.ee/reccorpus_lojas"
+  },
+  {
+    "id": "reccorpus-fashion",
+    "name": "Reccorpus",
+    "mallId": "fashion",
+    "segments": [
+      "Fitness",
+      "Praia"
+    ],
+    "unit": "",
+    "whatsapp": "",
+    "instagram": "https://www.instagram.com/reccorpus_oficial/",
+    "website": "https://linktr.ee/reccorpus_lojas"
+  },
+  {
+    "id": "dicollani-master-ci",
+    "name": "Dicollani Denim",
+    "mallId": "master-ci",
+    "segments": [
+      "Jeans"
+    ],
+    "unit": "AP 62–63",
+    "whatsapp": "",
+    "instagram": "https://www.instagram.com/dicollanidenim/",
+    "website": "https://www.grupokapiton.com.br/pages/dicollani-denim"
+  },
+  {
+    "id": "dicollani-master-br",
+    "name": "Dicollani Denim",
+    "mallId": "master-br",
+    "segments": [
+      "Jeans"
+    ],
+    "unit": "130–133",
+    "whatsapp": "5519996674728",
+    "instagram": "https://www.instagram.com/dicollanidenim/",
+    "website": "https://www.grupokapiton.com.br/pages/dicollani-denim"
+  },
+  {
+    "id": "fort-couro",
+    "name": "Fort Couro",
+    "mallId": "pmp",
+    "segments": [
+      "Acessórios"
+    ],
+    "unit": "",
+    "whatsapp": "5544991413254",
+    "instagram": "",
+    "website": ""
+  },
+  {
+    "id": "glow",
+    "name": "Glow",
+    "mallId": "pmp",
+    "segments": [
+      "Acessórios"
+    ],
+    "unit": "Quiosque",
+    "whatsapp": "5544999516818",
+    "instagram": "",
+    "website": ""
+  },
+  {
+    "id": "jaqueline",
+    "name": "Jaqueline Bueno",
+    "mallId": "pmp",
+    "segments": [
+      "Acessórios"
+    ],
+    "unit": "74",
+    "whatsapp": "5544991551336",
+    "instagram": "",
+    "website": ""
+  },
+  {
+    "id": "lovet",
+    "name": "Lovet",
+    "mallId": "pmp",
+    "segments": [
+      "Acessórios"
+    ],
+    "unit": "Quiosque 3",
+    "whatsapp": "5544997149044",
+    "instagram": "",
+    "website": ""
+  },
+  {
+    "id": "top-silver",
+    "name": "Top Silver",
+    "mallId": "pmp",
+    "segments": [
+      "Acessórios"
+    ],
+    "unit": "239",
+    "whatsapp": "5544998372848",
+    "instagram": "",
+    "website": ""
+  },
+  {
+    "id": "wj",
+    "name": "WJ Acessórios",
+    "mallId": "pmp",
+    "segments": [
+      "Acessórios"
+    ],
+    "unit": "22–24",
+    "whatsapp": "5547992928343",
+    "instagram": "",
+    "website": ""
   }
 ];
 export function normalize(s:string){return s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("pt-BR")}
