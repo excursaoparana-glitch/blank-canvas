@@ -20,7 +20,7 @@ describe("Homepage integration",()=>{
  });
  it("mobile menu opens, closes on navigation and Escape",async()=>{
   await setup();
-  const menu=screen.getByRole("button",{name:"Abrir menu"});
+  const menu=screen.getByLabelText("Abrir menu");
   fireEvent.click(menu);expect(screen.getByRole("navigation",{name:"Menu móvel"})).toBeInTheDocument();
   fireEvent.keyDown(window,{key:"Escape"});expect(screen.queryByRole("navigation",{name:"Menu móvel"})).not.toBeInTheDocument();
   fireEvent.click(menu);const nav=screen.getByRole("navigation",{name:"Menu móvel"});fireEvent.click(nav.querySelector('a[href="#marcas"]')!);expect(screen.queryByRole("navigation",{name:"Menu móvel"})).not.toBeInTheDocument();
