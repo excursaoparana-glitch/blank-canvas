@@ -42,7 +42,10 @@ function TripQr({trip}:{trip:Trip}){
  const link=tripLink(trip.id);
  const preview=()=>window.location.origin+"/?viagem="+encodeURIComponent(trip.id)+"#agenda";
  async function copy(){try{await navigator.clipboard.writeText(link);setMessage("Link copiado!")}catch{setMessage("Selecione e copie o link abaixo.")}}
- function download(){const url=URL.createObjectURL(new Blob([qrSvg(link)],{type:"image/svg+xml"}));const a=document.createElement("a");a.href=url;a.download="paranatur-viagem-"+trip.id+".svg";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+ function saveBlob(blob:Blob,extension:string){const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="paranatur-viagem-"+trip.id+"."+extension;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500)}
+ function download(){saveBlob(new Blob([qrSvg(link)],{type:"image/svg+xml"}),"svg")}
+ async function downloadPng(){try{const img=new Image();const url=URL.createObjectURL(new Blob([qrSvg(link)],{type:"image/svg+xml"}));try{await new Promise<void>((resolve,reject)=>{img.onload=()=>resolve();img.onerror=()=>reject(new Error("Imagem indisponível"));img.src=url});const canvas=document.createElement("canvas");canvas.width=980;canvas.height=980;const ctx=canvas.getContext("2d");if(!ctx)throw new Error("Canvas indisponível");ctx.imageSmoothingEnabled=false;ctx.fillStyle="#fff";ctx.fillRect(0,0,980,980);ctx.drawImage(img,0,0,980,980);const blob=await new Promise<Blob>((resolve,reject)=>canvas.toBlob(v=>v?resolve(v):reject(new Error("PNG indisponível")),"image/png"));saveBlob(blob,"png");setMessage("QR Code PNG preparado.")}finally{URL.revokeObjectURL(url)}}catch{setMessage("Não foi possível gerar PNG. Use o botão SVG.")}}
+ function share(){const text="Paraná Tour | "+trip.title+" — "+format(trip.start_date)+"\n"+link;window.open("https://wa.me/?text="+encodeURIComponent(text),"_blank","noopener,noreferrer")}
  if(!trip.published)return <small>Publique a viagem para liberar o QR Code.</small>;
  return <div style={{width:"100%",flexBasis:"100%",marginTop:12}}>
  <button type="button" className="pt-btn pt-outline" aria-expanded={visible} onClick={()=>{setVisible(!visible);setMessage("")}}><QrCode size={18}/> {visible?"Fechar QR Code":"QR Code da viagem"}</button>
@@ -51,7 +54,7 @@ function TripQr({trip}:{trip:Trip}){
  <img alt={"QR Code para "+trip.title} src={"data:image/svg+xml;charset=utf-8,"+encodeURIComponent(qrSvg(link))} width={220} height={220} style={{width:220,maxWidth:"100%",height:"auto",margin:"0 auto"}}/>
  <p>Este código permanente usa o domínio oficial. Só funcionará no site novo depois da troca do domínio.</p>
  <input aria-label="Link permanente da viagem" readOnly value={link} onFocus={e=>e.target.select()} style={{width:"100%",border:"1px solid #b7c3cc",borderRadius:8,padding:10,fontSize:14,color:"#172331",background:"#fff"}}/>
- <div className="pt-actions"><button type="button" className="pt-btn pt-primary" onClick={download}><Download size={17}/> Baixar QR Code</button><button type="button" className="pt-btn pt-outline" onClick={copy}><Copy size={17}/> Copiar link</button><a className="pt-btn pt-outline" href={preview()} target="_blank" rel="noreferrer">Testar viagem neste site <ArrowUpRight size={17}/></a></div><p role="status">{message}</p>
+ <div className="pt-actions"><button type="button" className="pt-btn pt-primary" onClick={download}><Download size={17}/> Baixar SVG</button><button type="button" className="pt-btn pt-primary" onClick={downloadPng}><Download size={17}/> Baixar PNG</button><button type="button" className="pt-btn pt-outline" onClick={share}>Compartilhar no WhatsApp</button><button type="button" className="pt-btn pt-outline" onClick={copy}><Copy size={17}/> Copiar link</button><a className="pt-btn pt-outline" href={preview()} target="_blank" rel="noreferrer">Testar viagem neste site <ArrowUpRight size={17}/></a></div><p role="status">{message}</p>
  </div>}
  </div>
 }
