@@ -50,3 +50,16 @@ describe("Protected catalog admin with simulated API",()=>{
   expect(screen.getByText(/somente fotos com autorização/)).toBeInTheDocument();
  });
 });
+
+describe("Catalog completeness",()=>{
+ it("shows metrics, filters incomplete contacts and hides matching records when filters change",async()=>{
+  await setup();await screen.findByText("Marca Teste");
+  expect(screen.getByText("Shoppings sem fotos")).toBeInTheDocument();
+  expect(screen.getByText("Cadastro incompleto")).toBeInTheDocument();
+  fireEvent.change(screen.getByLabelText("Qualidade do cadastro"),{target:{value:"phone"}});
+  expect(screen.queryByText("Marca Teste")).not.toBeInTheDocument();
+  fireEvent.change(screen.getByLabelText("Qualidade do cadastro"),{target:{value:"instagram"}});
+  expect(screen.getByText("Marca Teste")).toBeInTheDocument();
+  expect(screen.getByRole("button",{name:"Exportar catálogo CSV"})).toBeEnabled();
+ });
+});
