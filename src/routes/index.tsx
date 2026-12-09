@@ -46,7 +46,7 @@ export function Index() {
   const [open,setOpen] = useState(false);
   const [adminOpen,setAdminOpen] = useState(false);
   useEffect(()=>{if(window.location.hash==="#administracao")setAdminOpen(true);const onKey=(e:KeyboardEvent)=>{if(e.key==="Escape")setOpen(false)};window.addEventListener("keydown",onKey);return()=>window.removeEventListener("keydown",onKey)},[]);
-  useEffect(()=>{if(adminOpen)document.getElementById("administracao")?.scrollIntoView({block:"start"})},[adminOpen]);
+  useEffect(()=>{if(adminOpen)document.getElementById("administracao")?.scrollIntoView?.({block:"start"})},[adminOpen]);
   return <div className="pt" lang="pt-BR" id="inicio">
     <style>{css}</style>
     <a className="pt-skip" href="#conteudo">Ir para o conteúdo</a>
