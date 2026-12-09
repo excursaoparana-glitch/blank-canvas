@@ -1,0 +1,42 @@
+[
+  {
+    "id": "jaqueline",
+    "name": "Jaqueline Bueno",
+    "mall": "pmp",
+    "phone": "5544991832033",
+    "instagram": "https://www.instagram.com/jaquelinebuenopratadebali",
+    "site": "https://linktr.ee/jaquelinebuenoprata",
+    "mallSource": "https://paranamodapark.com.br/lojas",
+    "contactSource": "https://linktr.ee/jaquelinebuenoprata"
+  },
+  {
+    "id": "recco",
+    "name": "Recco",
+    "mall": "pmp",
+    "phone": "5544991736556",
+    "instagram": "https://www.instagram.com/reccooficial",
+    "site": "https://linktr.ee/reccooficial",
+    "mallSource": "https://paranamodapark.com.br/lojas",
+    "contactSource": "https://linktr.ee/reccooficial"
+  },
+  {
+    "id": "review-master-br-territorial",
+    "name": "Territorial",
+    "mall": "master-br",
+    "phone": "5547933887269",
+    "instagram": "https://www.instagram.com/territorialjeansoficial",
+    "site": "https://linktr.ee/territorialjeansbrusque",
+    "mallSource": "https://masterbrusque.com.br/todas-nossas-marcas",
+    "contactSource": "https://linktr.ee/territorialjeansbrusque"
+  },
+  {
+    "id": "review-master-br-perfectway",
+    "name": "Perfect Way",
+    "mall": "master-br",
+    "phone": "5547996150445",
+    "instagram": "https://www.instagram.com/universoperfectway/",
+    "site": "https://linktr.ee/perfectway",
+    "mallSource": "https://masterbrusque.com.br/todas-nossas-marcas",
+    "contactSource": "https://linktr.ee/perfectway"
+  }
+]
