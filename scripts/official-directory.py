@@ -32,15 +32,27 @@ def get(item):
     detail=urljoin(url,h.find("a")["href"]) if h.find("a",href=True) else url
     rows.append(dict(name=name,mall=mall,source=detail,whatsapp=phone,instagram=instagram))
   elif mall=="fashion":
-   for a in soup.find_all("a",string=re.compile(r"Veja a Loja",re.I)):
-    node=a.parent
-    for i in range(5):
-     if node.find(["h2","h3","h4","h5"]):break
-     if node.parent is None:break
-     node=node.parent
-    heading=node.find(["h2","h3","h4","h5"])
-    if heading:
-     rows.append(dict(name=heading.get_text(" ",strip=True),mall=mall,source=urljoin(url,a.get("href","")),whatsapp="",instagram=""))
+   details=set()
+   for a in soup.find_all("a",href=True):
+    href=urljoin(url,a["href"])
+    if "/lojas/ajaxWork/" in href:details.add(href)
+   def detail(href):
+    try:
+     with urllib.request.urlopen(urllib.request.Request(href,headers={"User-Agent":"Mozilla/5.0"}),timeout=12) as resp:s=BeautifulSoup(resp.read(),"html.parser")
+     heading=s.find(["h1","h2","h3","h4","h5"])
+     if not heading:return None
+     name=heading.get_text(" ",strip=True)
+     values=s.get_text(" ",strip=True)
+     phone=re.search(r"WHATSAPP:\s*([0-9() .+-]{10,20})",values,re.I)
+     ph=re.sub(r"\D","",phone.group(1)) if phone else ""
+     if re.fullmatch(r"\d{10,11}",ph):ph="55"+ph
+     if not re.fullmatch(r"55\d{10,11}",ph):ph=""
+     ig=next((urljoin(href,a["href"]) for a in s.find_all("a",href=True) if "instagram.com/" in a["href"]),"")
+     if not re.match(r"https://(www\.)?instagram\.com/[^/?]+",ig):ig=""
+     return dict(name=name,mall=mall,source=href,whatsapp=ph,instagram=ig)
+    except:return None
+   print("FASHION_DETAILS",len(details),flush=True)
+   with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:rows=[r for r in ex.map(detail,sorted(details)) if r]
   else:
    for a in soup.select("a[href]"):
     href=urljoin(url,a["href"]); name=a.get_text(" ",strip=True)
