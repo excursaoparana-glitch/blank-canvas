@@ -38,8 +38,8 @@ def get(item):
     if "/lojas/ajaxWork/" in href:details.add(href)
    def detail(href):
     try:
-     with urllib.request.urlopen(urllib.request.Request(href,headers={"User-Agent":"Mozilla/5.0"}),timeout=12) as resp:s=BeautifulSoup(resp.read(),"html.parser")
-     heading=s.find(["h1","h2","h3","h4","h5"])
+     with urllib.request.urlopen(urllib.request.Request(href,headers={"User-Agent":"Mozilla/5.0","X-Requested-With":"XMLHttpRequest"}),timeout=12) as resp:s=BeautifulSoup(resp.read().decode("utf-8","replace"),"html.parser")
+     heading=s.select_one(".cbp-l-project-title") or s.find(["h1","h2","h3","h4","h5"])
      if not heading:return None
      name=heading.get_text(" ",strip=True)
      values=s.get_text(" ",strip=True)
@@ -49,7 +49,8 @@ def get(item):
      if not re.fullmatch(r"55\d{10,11}",ph):ph=""
      ig=next((urljoin(href,a["href"]) for a in s.find_all("a",href=True) if "instagram.com/" in a["href"]),"")
      if not re.match(r"https://(www\.)?instagram\.com/[^/?]+",ig):ig=""
-     return dict(name=name,mall=mall,source=href,whatsapp=ph,instagram=ig)
+     local=re.search(r"LOCAL:\s*(.*?)(?:TELEFONE:|WHATSAPP:|SITE:|INSTAGRAM:|$)",values,re.I)
+     return dict(name=name,mall=mall,source=href,whatsapp=ph,instagram=ig,unit=local.group(1).strip() if local else "")
     except:return None
    print("FASHION_DETAILS",len(details),flush=True)
    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:rows=[r for r in ex.map(detail,sorted(details)) if r]
