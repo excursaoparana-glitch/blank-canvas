@@ -24,26 +24,10 @@ export const malls:Mall[] = [
   {
     "id": "fashion",
     "name": "Fashion Center",
-    "city": "São José do Rio Preto / Mirassol",
+    "city": "Mirassol",
     "uf": "SP",
     "description": "Centro de moda atacadista com coleções femininas, masculinas e acessórios.",
-    "address": "Região de São José do Rio Preto"
-  },
-  {
-    "id": "clube",
-    "name": "Clube da Moda",
-    "city": "São José do Rio Preto",
-    "uf": "SP",
-    "description": "Centro de compras no atacado.",
-    "address": "São José do Rio Preto"
-  },
-  {
-    "id": "avenida",
-    "name": "Avenida Fashion",
-    "city": "Maringá",
-    "uf": "PR",
-    "description": "Centro de moda para lojistas.",
-    "address": "Maringá"
+    "address": "Marginal Íris Bazzetti, km 447"
   },
   {
     "id": "master-ci",
@@ -72,10 +56,10 @@ export const malls:Mall[] = [
   {
     "id": "rota",
     "name": "Rota da Moda",
-    "city": "Mirassol",
+    "city": "São José do Rio Preto",
     "uf": "SP",
     "description": "Roteiro de compras de moda.",
-    "address": "Mirassol"
+    "address": "São José do Rio Preto — SP"
   }
 ];
 export const initialBrands:Brand[] = [
