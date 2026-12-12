@@ -1,0 +1,6083 @@
+[
+  {
+    "id": "amora",
+    "name": "Amora Cool",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "11",
+    "phone": "5544998245859",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "artsy",
+    "name": "Artsy",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "233–234",
+    "phone": "5517996708950",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "bazzy",
+    "name": "Bazzy",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "116–117",
+    "phone": "5544998659913",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "bella-millano",
+    "name": "Bella Millano",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "118",
+    "phone": "5544999476074",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "blitz",
+    "name": "Blitz Closet",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "221–222",
+    "phone": "5544999656657",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-brigidafios",
+    "name": "Brigida Fios",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "219–220",
+    "phone": "5544991160169",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-bycarola",
+    "name": "By Carola",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "5544984365241",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-borboletas",
+    "name": "Borboletas",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "60",
+    "phone": "5544991827385",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "cool-hit",
+    "name": "Cool Hit",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "111–113",
+    "phone": "5544999120565",
+    "instagram": "https://www.instagram.com/coolhitoficial/",
+    "website": "https://linktr.ee/coolhitoficial",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-coracanela",
+    "name": "Cora Canela",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "53–55",
+    "phone": "5544999442969",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-deep",
+    "name": "Deep",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "14–15",
+    "phone": "5544991138228",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "desnude",
+    "name": "Desnude",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "64–65",
+    "phone": "5544998882542",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-divadi",
+    "name": "Diva Di",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "162",
+    "phone": "5544988528512",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-divinity",
+    "name": "Divinity",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "S07",
+    "phone": "5544998140055",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-dumene",
+    "name": "Dumene",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "5544988219497",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-duplosentido",
+    "name": "Duplo Sentido",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "168–171",
+    "phone": "5544998579912",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-elva",
+    "name": "Elva",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "156–157",
+    "phone": "5544997697510",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-encantos",
+    "name": "Encantos",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "S13–S14",
+    "phone": "5544997446565",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-estratosfera",
+    "name": "Estratosfera",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "130",
+    "phone": "5544999196652",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-fajos",
+    "name": "Fajos",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "215",
+    "phone": "5544988358118",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-favorelli",
+    "name": "Favorelli",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "5544998519613",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "fille",
+    "name": "Fille",
+    "mall": "pmp",
+    "segments": [
+      "Feminina",
+      "Jeans"
+    ],
+    "unit": "229",
+    "phone": "5544998419540",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-finamocaremar",
+    "name": "Fina Moça & Remar",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "08–09",
+    "phone": "5544997513454",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-flordamoda",
+    "name": "Flor da Moda",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "50–51",
+    "phone": "5544999216092",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "flor-linda",
+    "name": "Flor Linda",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "172–174",
+    "phone": "554430132173",
+    "instagram": "https://www.instagram.com/florlindaoficial/",
+    "website": "https://bio.site/florlindaoficial",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-francielemorezzi",
+    "name": "Franciele Morezzi",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "45–47",
+    "phone": "5544999644908",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-iniciala",
+    "name": "Inicial A",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "16–17",
+    "phone": "5544999990096",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-isis",
+    "name": "Isis",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "5544999900911",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-juliarodrigues",
+    "name": "Júlia Rodrigues",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "218",
+    "phone": "5544984289082",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "la-portt",
+    "name": "La Portt",
+    "mall": "pmp",
+    "segments": [
+      "Feminina",
+      "Masculina"
+    ],
+    "unit": "83–84 / 122–123",
+    "phone": "5544999258725",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-lerizz",
+    "name": "Le Rizz",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "183–184",
+    "phone": "5544998510182",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-lilybelle",
+    "name": "Lily Belle",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "149–150",
+    "phone": "5544999336418",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-lislis",
+    "name": "Lis Lis",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "96",
+    "phone": "5544991363313",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-lokahi",
+    "name": "Lokahi",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "S06",
+    "phone": "5547991174519",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-luleg",
+    "name": "Luleg",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "242–245",
+    "phone": "5544997169009",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-luxo",
+    "name": "Luxo",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "154",
+    "phone": "5544997319991",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-luziafazzolli",
+    "name": "Luzia Fazzolli",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "56–58",
+    "phone": "5544999439091",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-madameformosa",
+    "name": "Madame Formosa",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "5544997245788",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-madamequiz",
+    "name": "Madame Quiz",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "5544999956122",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-madameshow",
+    "name": "Madame Show",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "197",
+    "phone": "554499718177",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-mado",
+    "name": "Madô",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "177–180",
+    "phone": "5544999690340",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-madribelle",
+    "name": "Madri Belle",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "92–93",
+    "phone": "554999476074",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "magda",
+    "name": "Magda Occhi",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "99–100",
+    "phone": "5544997319064",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-mariadondoca",
+    "name": "Maria Dondoca",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "101",
+    "phone": "5544984628374",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-mariaflor",
+    "name": "Maria Flor",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "06",
+    "phone": "5544999857929",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-mariapoa",
+    "name": "Mariapoá",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "235–236",
+    "phone": "5544997651110",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-meninaflor",
+    "name": "Menina Flor",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "75",
+    "phone": "5544991170078",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-missmary",
+    "name": "Miss Mary",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "167",
+    "phone": "554499972753",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "moca-de-pano",
+    "name": "Moça de Pano",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "212",
+    "phone": "5544997460022",
+    "instagram": "",
+    "website": "https://linktr.ee/mocadepanooficial",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-monda",
+    "name": "Monda",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "01–02",
+    "phone": "5544988282341",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-mondabelle",
+    "name": "Monda Belle",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "155",
+    "phone": "5544998734636",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-murau",
+    "name": "Murau",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "103–106",
+    "phone": "5544999538404",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-namine",
+    "name": "Namine",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "20–21",
+    "phone": "5544998423553",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-oimulher",
+    "name": "Oi Mulher",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "03",
+    "phone": "5544991031898",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "perfect-way",
+    "name": "Perfect Way",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "90–91",
+    "phone": "5544999334259",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-pimentaroxa",
+    "name": "Pimenta Roxa",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "68–69",
+    "phone": "5544988089766",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-plockrock",
+    "name": "Plock Rock",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "151 / 195–196",
+    "phone": "5544991399438",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-prioritat",
+    "name": "Prioritat",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "120–121",
+    "phone": "5544999169080",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-puraessencia",
+    "name": "Pura Essência",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "04–05",
+    "phone": "5544998767755",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "ramany",
+    "name": "Ramany",
+    "mall": "pmp",
+    "segments": [
+      "Feminina",
+      "Plus size",
+      "Casual",
+      "Clássica"
+    ],
+    "unit": "145–146",
+    "phone": "5544997509704",
+    "instagram": "",
+    "website": "https://linktr.ee/ramany",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-santissima",
+    "name": "Santissima",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "97–98",
+    "phone": "5511944556978",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-sessi",
+    "name": "Sessí",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "5511926485691",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-skenn",
+    "name": "Skenn",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "225–227",
+    "phone": "5544999954023",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-sopimenta",
+    "name": "Só Pimenta",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "04–05",
+    "phone": "554499990724",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-studioguapo",
+    "name": "Studio Guapo",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "85–86",
+    "phone": "5544999585053",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-tofashion",
+    "name": "TO Fashion",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "5544998255252",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-tuca",
+    "name": "Tuca",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "43–44",
+    "phone": "5543996650771",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-vanessaottoboni",
+    "name": "Vanessa Ottoboni",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "66–67",
+    "phone": "5544999194142",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-weekend",
+    "name": "Weekend",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "5544998073975",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "zampers",
+    "name": "Zamper’s",
+    "mall": "pmp",
+    "segments": [
+      "Plus size",
+      "Feminina",
+      "Casual",
+      "Clássica"
+    ],
+    "unit": "204–205",
+    "phone": "5544991553205",
+    "instagram": "",
+    "website": "https://zampers.com.br/",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-zari",
+    "name": "Zari",
+    "mall": "pmp",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "189–190",
+    "phone": "5544988508684",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-adizza",
+    "name": "Adizza",
+    "mall": "pmp",
+    "segments": [
+      "Jeans"
+    ],
+    "unit": "S11–S12",
+    "phone": "5544991131867",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "all-jeans",
+    "name": "All Jeans",
+    "mall": "pmp",
+    "segments": [
+      "Jeans"
+    ],
+    "unit": "140, 206–207",
+    "phone": "5544997259901",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "base-seth",
+    "name": "Base Seth",
+    "mall": "pmp",
+    "segments": [
+      "Jeans",
+      "Evangélica"
+    ],
+    "unit": "31",
+    "phone": "5544999050855",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-beeight",
+    "name": "Beeight",
+    "mall": "pmp",
+    "segments": [
+      "Jeans"
+    ],
+    "unit": "213–214",
+    "phone": "5544991523863",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-cobracriada",
+    "name": "Cobra Criada",
+    "mall": "pmp",
+    "segments": [
+      "Jeans"
+    ],
+    "unit": "87–88",
+    "phone": "5544997642051",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "degrant",
+    "name": "Degrant",
+    "mall": "pmp",
+    "segments": [
+      "Jeans"
+    ],
+    "unit": "S01–S03",
+    "phone": "554499863579",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "denim-zero",
+    "name": "Denim Zero",
+    "mall": "pmp",
+    "segments": [
+      "Jeans"
+    ],
+    "unit": "70–71",
+    "phone": "5544999060074",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "dicollani",
+    "name": "Dicollani Denim",
+    "mall": "pmp",
+    "segments": [
+      "Jeans"
+    ],
+    "unit": "67 B/C/D",
+    "phone": "5544998610403",
+    "instagram": "https://www.instagram.com/dicollanidenim/",
+    "website": "https://www.grupokapiton.com.br/pages/dicollani-denim",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-gliss",
+    "name": "Gliss",
+    "mall": "pmp",
+    "segments": [
+      "Jeans"
+    ],
+    "unit": "237–238",
+    "phone": "5544999383815",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-kdu",
+    "name": "KDU",
+    "mall": "pmp",
+    "segments": [
+      "Jeans"
+    ],
+    "unit": "129–130",
+    "phone": "5544999454722",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-kakalo",
+    "name": "Kakalo",
+    "mall": "pmp",
+    "segments": [
+      "Jeans"
+    ],
+    "unit": "202–203",
+    "phone": "5544991492305",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-l7jeans",
+    "name": "L7 Jeans",
+    "mall": "pmp",
+    "segments": [
+      "Jeans"
+    ],
+    "unit": "131–133",
+    "phone": "5544991859459",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-lalindadenim",
+    "name": "Lalinda Denim",
+    "mall": "pmp",
+    "segments": [
+      "Jeans"
+    ],
+    "unit": "",
+    "phone": "5544991362681",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-marden",
+    "name": "Marden",
+    "mall": "pmp",
+    "segments": [
+      "Jeans"
+    ],
+    "unit": "139",
+    "phone": "5544998186776",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-musk",
+    "name": "Musk",
+    "mall": "pmp",
+    "segments": [
+      "Jeans"
+    ],
+    "unit": "143–144",
+    "phone": "5544998501266",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-nitidojeans",
+    "name": "Nitido Jeans",
+    "mall": "pmp",
+    "segments": [
+      "Jeans"
+    ],
+    "unit": "39–40",
+    "phone": "5544999730309",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-perolarara",
+    "name": "Pérola Rara",
+    "mall": "pmp",
+    "segments": [
+      "Jeans"
+    ],
+    "unit": "208–209",
+    "phone": "5544988550202",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-recrutajeans",
+    "name": "Recruta Jeans",
+    "mall": "pmp",
+    "segments": [
+      "Jeans"
+    ],
+    "unit": "195–196",
+    "phone": "5544999303647",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-visceral",
+    "name": "Visceral",
+    "mall": "pmp",
+    "segments": [
+      "Jeans"
+    ],
+    "unit": "141–142",
+    "phone": "5544998352856",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-alinecerkunvis",
+    "name": "Aline Cerkunvis",
+    "mall": "pmp",
+    "segments": [
+      "Evangélica"
+    ],
+    "unit": "89",
+    "phone": "5544999975508",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-cechiq",
+    "name": "Cechiq",
+    "mall": "pmp",
+    "segments": [
+      "Evangélica"
+    ],
+    "unit": "67a",
+    "phone": "5544991487560",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "dona-charme",
+    "name": "Dona Charme",
+    "mall": "pmp",
+    "segments": [
+      "Evangélica"
+    ],
+    "unit": "198–199",
+    "phone": "5544991437071",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "fascinius",
+    "name": "Fascinius",
+    "mall": "pmp",
+    "segments": [
+      "Evangélica"
+    ],
+    "unit": "152–153",
+    "phone": "5544997714479",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-filoblu",
+    "name": "Filoblu",
+    "mall": "pmp",
+    "segments": [
+      "Evangélica"
+    ],
+    "unit": "",
+    "phone": "5544998977586",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "hapuk",
+    "name": "Hapuk",
+    "mall": "pmp",
+    "segments": [
+      "Evangélica"
+    ],
+    "unit": "25–28",
+    "phone": "5544998514880",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-imperio",
+    "name": "Império",
+    "mall": "pmp",
+    "segments": [
+      "Evangélica"
+    ],
+    "unit": "",
+    "phone": "5544999019980",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-janypim",
+    "name": "Jany Pim",
+    "mall": "pmp",
+    "segments": [
+      "Evangélica"
+    ],
+    "unit": "35–36",
+    "phone": "5544998236396",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-lekazis",
+    "name": "Lekazis",
+    "mall": "pmp",
+    "segments": [
+      "Evangélica"
+    ],
+    "unit": "18",
+    "phone": "5544997000359",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-montaria",
+    "name": "Montaria",
+    "mall": "pmp",
+    "segments": [
+      "Evangélica"
+    ],
+    "unit": "29–30",
+    "phone": "5517997478808",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-purosharmy",
+    "name": "Puro Sharmy",
+    "mall": "pmp",
+    "segments": [
+      "Evangélica"
+    ],
+    "unit": "37–38",
+    "phone": "5544988060932",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-roupadoceu",
+    "name": "Roupa do Céu",
+    "mall": "pmp",
+    "segments": [
+      "Evangélica"
+    ],
+    "unit": "",
+    "phone": "5544988198381",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-tatamartello",
+    "name": "Tata Martello",
+    "mall": "pmp",
+    "segments": [
+      "Evangélica"
+    ],
+    "unit": "41–42 / 59",
+    "phone": "5544998029655",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-verine",
+    "name": "Vérine",
+    "mall": "pmp",
+    "segments": [
+      "Evangélica"
+    ],
+    "unit": "",
+    "phone": "5544991335715",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-bellahcurves",
+    "name": "Bellah Curves",
+    "mall": "pmp",
+    "segments": [
+      "Plus size"
+    ],
+    "unit": "08–10",
+    "phone": "5544991386272",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-clariet",
+    "name": "Clariet",
+    "mall": "pmp",
+    "segments": [
+      "Plus size"
+    ],
+    "unit": "164–165",
+    "phone": "5544999242420",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-dalumodas",
+    "name": "Dalu Modas",
+    "mall": "pmp",
+    "segments": [
+      "Plus size"
+    ],
+    "unit": "216–217",
+    "phone": "554430132216",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-giovanajulia",
+    "name": "Giovana Julia",
+    "mall": "pmp",
+    "segments": [
+      "Plus size"
+    ],
+    "unit": "159–161",
+    "phone": "5544998384001",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-loe",
+    "name": "Loe",
+    "mall": "pmp",
+    "segments": [
+      "Plus size"
+    ],
+    "unit": "",
+    "phone": "5544999977850",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-mariadoinga",
+    "name": "Maria do Ingá",
+    "mall": "pmp",
+    "segments": [
+      "Plus size"
+    ],
+    "unit": "",
+    "phone": "5544997572969",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-pmp-raffinata",
+    "name": "Raffinata",
+    "mall": "pmp",
+    "segments": [
+      "Plus size"
+    ],
+    "unit": "230",
+    "phone": "5544997079029",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "savannah",
+    "name": "Savannah",
+    "mall": "pmp",
+    "segments": [
+      "Plus size"
+    ],
+    "unit": "48–49",
+    "phone": "5544998250035",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "valentina",
+    "name": "Valentina Ferreira",
+    "mall": "pmp",
+    "segments": [
+      "Plus size"
+    ],
+    "unit": "240–241",
+    "phone": "5544991411555",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "kactoos",
+    "name": "Kactoos",
+    "mall": "pmp",
+    "segments": [
+      "Masculina"
+    ],
+    "unit": "210–211",
+    "phone": "5544984383933",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "fort-couro",
+    "name": "Fort Couro",
+    "mall": "pmp",
+    "segments": [
+      "Acessórios"
+    ],
+    "unit": "",
+    "phone": "5544991413254",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "glow",
+    "name": "Glow",
+    "mall": "pmp",
+    "segments": [
+      "Acessórios"
+    ],
+    "unit": "Quiosque",
+    "phone": "5544999516818",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "jaqueline",
+    "name": "Jaqueline Bueno",
+    "mall": "pmp",
+    "segments": [
+      "Acessórios"
+    ],
+    "unit": "74",
+    "phone": "5544991551336",
+    "instagram": "https://www.instagram.com/jaquelinebuenopratadebali",
+    "website": "https://linktr.ee/jaquelinebuenoprata",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "lovet",
+    "name": "Lovet",
+    "mall": "pmp",
+    "segments": [
+      "Acessórios"
+    ],
+    "unit": "Quiosque 3",
+    "phone": "5544997149044",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "top-silver",
+    "name": "Top Silver",
+    "mall": "pmp",
+    "segments": [
+      "Acessórios"
+    ],
+    "unit": "239",
+    "phone": "5544998372848",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "wj",
+    "name": "WJ Acessórios",
+    "mall": "pmp",
+    "segments": [
+      "Acessórios"
+    ],
+    "unit": "22–24",
+    "phone": "5547992928343",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "karicia",
+    "name": "Karícia",
+    "mall": "pmp",
+    "segments": [
+      "Íntima"
+    ],
+    "unit": "200–201",
+    "phone": "5544991543411",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "recco",
+    "name": "Recco",
+    "mall": "pmp",
+    "segments": [
+      "Íntima"
+    ],
+    "unit": "175–176",
+    "phone": "5544991736556",
+    "instagram": "https://www.instagram.com/reccooficial",
+    "website": "https://linktr.ee/reccooficial",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "dk-fitness",
+    "name": "DK Fitness",
+    "mall": "pmp",
+    "segments": [
+      "Fitness",
+      "Praia"
+    ],
+    "unit": "",
+    "phone": "5544997433845",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "logata",
+    "name": "Logata",
+    "mall": "pmp",
+    "segments": [
+      "Fitness",
+      "Praia"
+    ],
+    "unit": "63",
+    "phone": "5544988284951",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "reccorpus",
+    "name": "Reccorpus",
+    "mall": "pmp",
+    "segments": [
+      "Fitness",
+      "Praia"
+    ],
+    "unit": "185–186",
+    "phone": "5544999533778",
+    "instagram": "https://www.instagram.com/reccorpus_oficial/",
+    "website": "https://linktr.ee/reccorpus_lojas",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "dent",
+    "name": "Dent D’Leão",
+    "mall": "pmp",
+    "segments": [
+      "Infantil"
+    ],
+    "unit": "33–34",
+    "phone": "5544997680181",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "koli",
+    "name": "Koli",
+    "mall": "pmp",
+    "segments": [
+      "Infantil"
+    ],
+    "unit": "S15–S16",
+    "phone": "5544998037515",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "sul-kids",
+    "name": "Sul Kids",
+    "mall": "pmp",
+    "segments": [
+      "Infantil"
+    ],
+    "unit": "94",
+    "phone": "5544984359821",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "official-pmp-llaure",
+    "name": "L'LAURÊ",
+    "mall": "pmp",
+    "segments": [],
+    "unit": "",
+    "phone": "5543991950564",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "official-pmp-mimimei",
+    "name": "MIMIMEI",
+    "mall": "pmp",
+    "segments": [],
+    "unit": "",
+    "phone": "5544988459795",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "official-pmp-men",
+    "name": "M e N",
+    "mall": "pmp",
+    "segments": [],
+    "unit": "",
+    "phone": "554497701683",
+    "instagram": "",
+    "website": "",
+    "source": "https://paranamodapark.com.br/lojas"
+  },
+  {
+    "id": "review-master-br-alljeans",
+    "name": "All Jeans",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/all-jeans/"
+  },
+  {
+    "id": "review-master-br-bg7",
+    "name": "BG7",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/bg7/"
+  },
+  {
+    "id": "review-master-br-bagagemobrigatoria",
+    "name": "Bagagem Obrigatória",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/bagagem-obrigatoria/"
+  },
+  {
+    "id": "review-master-br-ckm",
+    "name": "CKM",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/ckm/"
+  },
+  {
+    "id": "review-master-br-cantosevitrine",
+    "name": "Cantos e Vitrine",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/cantos-e-vitrine/"
+  },
+  {
+    "id": "review-master-br-demarchfios",
+    "name": "Demarch Fios",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/demarch-fios/"
+  },
+  {
+    "id": "review-master-br-denimzero",
+    "name": "Denim Zero",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/denim-zero/"
+  },
+  {
+    "id": "review-master-br-dentedeleao",
+    "name": "Dente de Leão",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/dente-de-leao/"
+  },
+  {
+    "id": "review-master-br-donnadolce",
+    "name": "Donna Dolce",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/donna-dolce/"
+  },
+  {
+    "id": "review-master-br-emerimconnect",
+    "name": "Emerim Connect",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/emerim-connect/"
+  },
+  {
+    "id": "review-master-br-encantos",
+    "name": "Encantos",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/encantos/"
+  },
+  {
+    "id": "review-master-br-finamoca",
+    "name": "Fina Moça",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/fina-moca/"
+  },
+  {
+    "id": "review-master-br-florlinda",
+    "name": "Flor Linda",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/flor-linda/"
+  },
+  {
+    "id": "review-master-br-forusejeans",
+    "name": "For Use Jeans",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/for-use-jeans/"
+  },
+  {
+    "id": "review-master-br-glos",
+    "name": "Glos",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/glos/"
+  },
+  {
+    "id": "review-master-br-imperio",
+    "name": "Império",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/imperio/"
+  },
+  {
+    "id": "review-master-br-industrya",
+    "name": "Industrya",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/industrya/"
+  },
+  {
+    "id": "review-master-br-joelik",
+    "name": "Joelik",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/joelik/"
+  },
+  {
+    "id": "review-master-br-johnstyle",
+    "name": "John Style",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/john-style/"
+  },
+  {
+    "id": "review-master-br-jossancle",
+    "name": "Jossancle",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/jossancle/"
+  },
+  {
+    "id": "review-master-br-ladylu",
+    "name": "Lady Lú",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/lady-lu/"
+  },
+  {
+    "id": "review-master-br-lallie",
+    "name": "Lallie",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/lallie/"
+  },
+  {
+    "id": "review-master-br-lifewaysport",
+    "name": "Life Way Sport",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/life-way-sport/"
+  },
+  {
+    "id": "review-master-br-luaencantada",
+    "name": "Lua Encantada",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/lua-encantada/"
+  },
+  {
+    "id": "review-master-br-luckyyou",
+    "name": "Lucky You",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/lucky-you/"
+  },
+  {
+    "id": "review-master-br-liriocanela",
+    "name": "Lírio Canela",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/lirio-canela/"
+  },
+  {
+    "id": "review-master-br-mlecymalhas",
+    "name": "M Lecy Malhas",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/m-lecy-malhas/"
+  },
+  {
+    "id": "review-master-br-magus",
+    "name": "Magus",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/magus/"
+  },
+  {
+    "id": "review-master-br-mamobrasil",
+    "name": "Mamo Brasil",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/mamo-brasil/"
+  },
+  {
+    "id": "review-master-br-manualkahua",
+    "name": "Manual Kahua",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/manual-kahua/"
+  },
+  {
+    "id": "review-master-br-maya",
+    "name": "Maya",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/maya/"
+  },
+  {
+    "id": "review-master-br-monatega",
+    "name": "Monatega",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/monatega/"
+  },
+  {
+    "id": "review-master-br-mondabelle",
+    "name": "Monda Belle",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/monda-belle/"
+  },
+  {
+    "id": "review-master-br-morenalinda",
+    "name": "Morena Linda",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/morena-linda/"
+  },
+  {
+    "id": "review-master-br-namine",
+    "name": "Namine",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/namine/"
+  },
+  {
+    "id": "review-master-br-pedradosol",
+    "name": "Pedra do Sol",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/pedra-do-sol/"
+  },
+  {
+    "id": "review-master-br-perfectway",
+    "name": "Perfect Way",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "5547996150445",
+    "instagram": "https://www.instagram.com/universoperfectway/",
+    "website": "https://linktr.ee/perfectway",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/perfect-way/"
+  },
+  {
+    "id": "review-master-br-pinklu",
+    "name": "Pink Lu",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/pink-lu/"
+  },
+  {
+    "id": "review-master-br-remar",
+    "name": "Remar",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/remar/"
+  },
+  {
+    "id": "review-master-br-skenn",
+    "name": "Skenn",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/skenn/"
+  },
+  {
+    "id": "review-master-br-softbonni",
+    "name": "Soft Bonni",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/soft-bonni/"
+  },
+  {
+    "id": "review-master-br-tofashion",
+    "name": "TO Fashion",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/to-fashion/"
+  },
+  {
+    "id": "review-master-br-territorial",
+    "name": "Territorial",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "5547933887269",
+    "instagram": "https://www.instagram.com/territorialjeansoficial",
+    "website": "https://linktr.ee/territorialjeansbrusque",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/territorial/"
+  },
+  {
+    "id": "review-master-br-tharog",
+    "name": "Tharog",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/tharog/"
+  },
+  {
+    "id": "review-master-br-tratto",
+    "name": "Tratto",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/tratto/"
+  },
+  {
+    "id": "review-master-br-wj",
+    "name": "WJ",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/wj/"
+  },
+  {
+    "id": "review-master-br-nbloombynamine",
+    "name": "nbloom by Namine",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/marca/profile/view/slug/nbloom-by-namine/"
+  },
+  {
+    "id": "aflorar",
+    "name": "Aflorar Collection",
+    "mall": "vest",
+    "segments": [],
+    "unit": "242",
+    "phone": "5544998451513",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/moda-feminina-atacado-aflorar-collection-2/"
+  },
+  {
+    "id": "alfredo",
+    "name": "Alfredo Augusto",
+    "mall": "vest",
+    "segments": [],
+    "unit": "149",
+    "phone": "5544988372501",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/alfredo-augusto-moda-feminina-atacado/"
+  },
+  {
+    "id": "allcool",
+    "name": "Allcool",
+    "mall": "vest",
+    "segments": [],
+    "unit": "115",
+    "phone": "5544998240064",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/allcool-rrp-representacao/"
+  },
+  {
+    "id": "ana-valentina",
+    "name": "Ana Valentina Store",
+    "mall": "vest",
+    "segments": [],
+    "unit": "49",
+    "phone": "554488681648",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/ana-valentina-store/"
+  },
+  {
+    "id": "appe-vest",
+    "name": "Appe",
+    "mall": "vest",
+    "segments": [],
+    "unit": "63/81",
+    "phone": "5544998592065",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/atacado-appe-moda-feminina-atacado/"
+  },
+  {
+    "id": "aylla",
+    "name": "Aylla All Size",
+    "mall": "vest",
+    "segments": [],
+    "unit": "001/002",
+    "phone": "5544984075359",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/moda-feminina-plus-size-atacado-aylla-all-size/"
+  },
+  {
+    "id": "basico",
+    "name": "Básico do Básico",
+    "mall": "vest",
+    "segments": [],
+    "unit": "06/07b",
+    "phone": "5544991374762",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/basico-do-basico-moda-intima-atacado/"
+  },
+  {
+    "id": "bella-gi",
+    "name": "Bella Gi",
+    "mall": "vest",
+    "segments": [],
+    "unit": "58",
+    "phone": "5544999755326",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/bella-gi/"
+  },
+  {
+    "id": "bella-lu",
+    "name": "Bella Lu",
+    "mall": "vest",
+    "segments": [],
+    "unit": "25",
+    "phone": "5544991666988",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/bella-lu/"
+  },
+  {
+    "id": "bland",
+    "name": "Bland Denim",
+    "mall": "vest",
+    "segments": [],
+    "unit": "230/231",
+    "phone": "5544999407003",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/bland-denim/"
+  },
+  {
+    "id": "official-vest-bonssonhospijamas",
+    "name": "BONS SONHOS PIJAMAS",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999522944",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/bons-sonhos-pijamas-atacado/"
+  },
+  {
+    "id": "official-vest-boomerang",
+    "name": "BOOMERANG",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999522944",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/boomerang-moda-masculina-atacado/"
+  },
+  {
+    "id": "official-vest-borboletas",
+    "name": "BORBOLETAS",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999522944",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/borboletas-moda-feminina-atacado/"
+  },
+  {
+    "id": "official-vest-calitramodafeminina",
+    "name": "CALITRA MODA FEMININA",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5543998316268",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/calitra-moda-feminina/"
+  },
+  {
+    "id": "official-vest-carollcollection",
+    "name": "CAROLL COLLECTION",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999522944",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/moda-feminina-atacado-caroll-collection/"
+  },
+  {
+    "id": "official-vest-ckm",
+    "name": "CKM",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544988213523",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/ckm-moda-plus-size-atacado/"
+  },
+  {
+    "id": "official-vest-cobracriada",
+    "name": "COBRA CRIADA",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999522944",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/cobra-criada-moda-masculina-atacado/"
+  },
+  {
+    "id": "official-vest-collieteen",
+    "name": "COLLIE TEEN",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997642051",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/collie-teen-moda-infantil-atacado/"
+  },
+  {
+    "id": "official-vest-conectajeans",
+    "name": "CONECTA JEANS",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997642051",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/conecta-jeans-atacado/"
+  },
+  {
+    "id": "official-vest-contoacaju",
+    "name": "CONTO À CAJU",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544998031054",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/moda-feminina-atacado-conto-a-caju/"
+  },
+  {
+    "id": "official-vest-coococriacoes",
+    "name": "COOCO  CRIAÇÕES",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997642051",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/moda-feminina-atacado-cooco-criacoes/"
+  },
+  {
+    "id": "official-vest-dalumodas",
+    "name": "DALU MODAS",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997642051",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/dalu-modas-moda-plus-size-atacado/"
+  },
+  {
+    "id": "official-vest-dipievirepublicacountry",
+    "name": "DI PIEVI / REPÚBLICA COUNTRY",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5543999874056",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/di-pievi-moda-country-atacado/"
+  },
+  {
+    "id": "official-vest-divadi",
+    "name": "DIVA DI",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997642051",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/moda-feminina-atacado-diva-di/"
+  },
+  {
+    "id": "official-vest-enemig",
+    "name": "ENEMIG",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997642051",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/enemig-moda-feminina-atacado/"
+  },
+  {
+    "id": "official-vest-enemigkids",
+    "name": "ENEMIG KIDS",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997642051",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/enemig-kids-moda-infantil-atacado/"
+  },
+  {
+    "id": "official-vest-estilinho",
+    "name": "ESTILINHO",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997642051",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/estilinho-moda-bebe-atacado/"
+  },
+  {
+    "id": "official-vest-estilodevestir",
+    "name": "ESTILO DE VESTIR",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "554499427200",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/estilo-de-vestir-moda-feminina-atacado/"
+  },
+  {
+    "id": "feitoah",
+    "name": "Feitoah",
+    "mall": "vest",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "554499427200",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/feitoah/"
+  },
+  {
+    "id": "official-vest-fercosjeans",
+    "name": "FERCO’S JEANS",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "554499427200",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/fercos-jeans-moda-jeans-atacado/"
+  },
+  {
+    "id": "official-vest-fourstylesgrifes",
+    "name": "FOUR STYLES GRIFES",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544991556770",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/four-styles-grifes/"
+  },
+  {
+    "id": "official-vest-garotasteen",
+    "name": "GAROTAS TEEN",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "554499427200",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/garotas-teen-moda-teen-atacado/"
+  },
+  {
+    "id": "official-vest-gigio",
+    "name": "GIGIO",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "554499427200",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/gigio-moda-infantil-atacado/"
+  },
+  {
+    "id": "official-vest-giovanajulia",
+    "name": "GIOVANA JULIA",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "554499427200",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/giovana-julia-moda-plus-size-atacado/"
+  },
+  {
+    "id": "official-vest-jasmingmodaplus",
+    "name": "JASMING MODA PLUS",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544988237610",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/jasming-moda-plus/"
+  },
+  {
+    "id": "official-vest-joelik",
+    "name": "JOELIK",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "554499427200",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/joelik-moda-evangelica-atacado/"
+  },
+  {
+    "id": "official-vest-kactoos",
+    "name": "KACTOOS",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999215301",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/kactoos-moda-masculina-atacado/"
+  },
+  {
+    "id": "official-vest-kadilus",
+    "name": "KADILU’S",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544991287060",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/kadilus-moda-feminina-atacado/"
+  },
+  {
+    "id": "official-vest-labijorca",
+    "name": "LA BIJORCA",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544991287060",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/la-bijorca-acessorios-atacado/"
+  },
+  {
+    "id": "official-vest-lamoncy",
+    "name": "LA MONCY",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544991287060",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/la-moncy-jeans-atacado/"
+  },
+  {
+    "id": "official-vest-lafmodas",
+    "name": "LAF MODAS",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544991287060",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/laf-moda-masculina-atacado/"
+  },
+  {
+    "id": "official-vest-lallie",
+    "name": "LALLIE",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544991287060",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/lallie-moda-feminina-atacado/"
+  },
+  {
+    "id": "official-vest-legitimadefesa",
+    "name": "LEGÍTIMA DEFESA",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544991287060",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/legitima-defesa-jeans-plus-size-atacado/"
+  },
+  {
+    "id": "official-vest-lieefashion",
+    "name": "LIEE FASHION",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544991287060",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/liee-fashion-moda-feminina-atacado/"
+  },
+  {
+    "id": "official-vest-lifeacessorios",
+    "name": "LIFE ACESSÓRIOS",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544998226567",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/life-acessorios-atacado/"
+  },
+  {
+    "id": "official-vest-lindag",
+    "name": "LINDA G",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997101624",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/linda-g/"
+  },
+  {
+    "id": "official-vest-lumybyparis",
+    "name": "LUMY BY PARIS",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544998120762",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/lumy-moda-feminina-plus-size-atacado/"
+  },
+  {
+    "id": "official-vest-lunedi",
+    "name": "LUNEDI",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544998120762",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/lunedi-moda-infantil-atacado/"
+  },
+  {
+    "id": "official-vest-macahortela",
+    "name": "MAÇÃ HORTELÃ",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544998120762",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/maca-hortela-moda-feminina-atacado/"
+  },
+  {
+    "id": "official-vest-mado",
+    "name": "MADÔ",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544998120762",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/mado-moda-feminina-atacado/"
+  },
+  {
+    "id": "official-vest-malubijuterias",
+    "name": "MALU BIJUTERIAS",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544998120762",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/malu-bijuterias-acessorios-atacado/"
+  },
+  {
+    "id": "official-vest-maniamodas",
+    "name": "MANIA MODAS",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544998137746",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/mania-modas/"
+  },
+  {
+    "id": "official-vest-mariakatherine",
+    "name": "MARIA KATHERINE",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544998120762",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/maria-katherine-moda-feminina-atacado/"
+  },
+  {
+    "id": "official-vest-menshouse",
+    "name": "MEN’S HOUSE",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544988612235",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/biotwo/"
+  },
+  {
+    "id": "official-vest-meninabonita",
+    "name": "MENINA BONITA",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544991001212",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/menina-bonita-moda-feminina-atacado/"
+  },
+  {
+    "id": "official-vest-missstore",
+    "name": "MISS STORE",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997557054",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/miss-store/"
+  },
+  {
+    "id": "official-vest-nubia",
+    "name": "NUBIA",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544988677741",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/nubia-moda-feminina-atacado/"
+  },
+  {
+    "id": "official-vest-pakita",
+    "name": "PAKITA",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997557054",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/catapof-grupo-pakita-moda-infantil-atacado/"
+  },
+  {
+    "id": "official-vest-panterasportwear",
+    "name": "PANTERA SPORT WEAR",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997557054",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/pantera-sport-wear-moda-esportiva-atacado/"
+  },
+  {
+    "id": "official-vest-papoula",
+    "name": "PAPOULA",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997557054",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/papoula-moda-feminina-atacado/"
+  },
+  {
+    "id": "official-vest-partidoalto",
+    "name": "PARTIDO ALTO",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544991063058",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/partido-alto-moda-feminina-atacado/"
+  },
+  {
+    "id": "official-vest-passosdetigre",
+    "name": "PASSOS DE TIGRE",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997557054",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/passos-de-tigre-moda-feminina-atacado/"
+  },
+  {
+    "id": "official-vest-pepperbijoux",
+    "name": "PEPPER BIJOUX",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997114225",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/pepper-bijoux-acessorios-atacado/"
+  },
+  {
+    "id": "official-vest-petra",
+    "name": "PETRA",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997557054",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/petra-moda-masculina-atacado/"
+  },
+  {
+    "id": "official-vest-phjeans",
+    "name": "PH JEANS",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999693768",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/ph-jeans-atacado/"
+  },
+  {
+    "id": "official-vest-preferencialjeans",
+    "name": "PREFERENCIAL JEANS",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999476074",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/preferencial-jeans/"
+  },
+  {
+    "id": "official-vest-purosangue",
+    "name": "PURO SANGUE",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999476074",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/puro-sangue-moda-country-atacado/"
+  },
+  {
+    "id": "official-vest-quatrocoracoes",
+    "name": "QUATRO CORAÇÕES",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "554497111929",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/quatro-coracoes/"
+  },
+  {
+    "id": "ramany-vest",
+    "name": "Ramany",
+    "mall": "vest",
+    "segments": [
+      "Feminina",
+      "Plus size",
+      "Casual",
+      "Clássica"
+    ],
+    "unit": "251/252",
+    "phone": "5544999476074",
+    "instagram": "",
+    "website": "https://linktr.ee/ramany",
+    "source": "https://vestsul.com.br/loja/ramany-moda-feminina-atacado/"
+  },
+  {
+    "id": "official-vest-reccolingerie",
+    "name": "RECCO LINGERIE",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "554430278740",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/recco-lingerie-moda-intima-atacado/"
+  },
+  {
+    "id": "reccorpus-vest",
+    "name": "Reccorpus",
+    "mall": "vest",
+    "segments": [
+      "Fitness",
+      "Praia"
+    ],
+    "unit": "42/43",
+    "phone": "5544999476074",
+    "instagram": "https://www.instagram.com/reccorpus_oficial/",
+    "website": "https://linktr.ee/reccorpus_lojas",
+    "source": "https://vestsul.com.br/loja/reccorpus-moda-praia-e-fitness-atacado/"
+  },
+  {
+    "id": "official-vest-rhinosize",
+    "name": "RHINO SIZE",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5543984467353",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/rhino-size/"
+  },
+  {
+    "id": "official-vest-sessi",
+    "name": "SESSÍ",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "554491354146",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/sessi/"
+  },
+  {
+    "id": "official-vest-stilfemme",
+    "name": "STIL FEMME",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544998123917",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/stil-femme-moda-feminina-atacado/"
+  },
+  {
+    "id": "official-vest-studiomarlacandida",
+    "name": "STUDIO MARLA CANDIDA",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997372083",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/studio-marla-candida-salao-de-beleza/"
+  },
+  {
+    "id": "official-vest-suef",
+    "name": "SUEF",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997372083",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/suef-moda-feminina-atacado/"
+  },
+  {
+    "id": "official-vest-sulkids",
+    "name": "SUL KIDS",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544984133478",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/sul-kids-moda-infantil-atacado/"
+  },
+  {
+    "id": "official-vest-symarellacurves",
+    "name": "SYMARELLA CURVES",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544998157553",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/symarella-curves/"
+  },
+  {
+    "id": "official-vest-symarellamodafeminina",
+    "name": "SYMARELLA MODA FEMININA",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997271034",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/symarella-moda-feminina/"
+  },
+  {
+    "id": "official-vest-tanielealicebyblanco",
+    "name": "TANIELE ALICE BY BLANCO",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997155393",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/taniele-alice-moda-evangelica-atacado/"
+  },
+  {
+    "id": "official-vest-terramae",
+    "name": "TERRA MÃE",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997372083",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/terra-mae-moda-feminina-plus-size-atacado/"
+  },
+  {
+    "id": "official-vest-tflow",
+    "name": "TFLOW",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "554498515651",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/tflow/"
+  },
+  {
+    "id": "official-vest-topshoes",
+    "name": "TOP SHOES",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/top-shoes-calcados-atacado/"
+  },
+  {
+    "id": "official-vest-trattojeans",
+    "name": "TRATTO JEANS",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544991852729",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/tratto-jeans-atacado/"
+  },
+  {
+    "id": "official-vest-tripjeans",
+    "name": "TRIP JEANS",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544988226213",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/trip-jeans-atacado/"
+  },
+  {
+    "id": "official-vest-usesemmpre",
+    "name": "USE SEMMPRE",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544988226213",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/sempre-sensual-moda-intima-atacado/"
+  },
+  {
+    "id": "official-vest-uzzicollection",
+    "name": "UZZI COLLECTION",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544988226213",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/moda-feminina-atacado-uzzi-collection/"
+  },
+  {
+    "id": "official-vest-vanessalima",
+    "name": "VANESSA LIMA",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544988226213",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/vanessa-lima-moda-feminina-atacado/"
+  },
+  {
+    "id": "official-vest-viasorrento",
+    "name": "VIA SORRENTO",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544991267301",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/via-sorrento-moda-jeans-atacado/"
+  },
+  {
+    "id": "official-vest-vinco",
+    "name": "VINCO",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544988226213",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/vinco-moda-feminina-atacado/"
+  },
+  {
+    "id": "official-vest-wavecore",
+    "name": "WAVE CORE",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544991786151",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/wave-core-moda-masculina-atacado/"
+  },
+  {
+    "id": "official-vest-winnie",
+    "name": "WINNIE",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544988589865",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/winnie/"
+  },
+  {
+    "id": "official-vest-wolfgan",
+    "name": "WOLFGAN",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "554498068598",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/wolfgan/"
+  },
+  {
+    "id": "official-vest-worldman",
+    "name": "WORLD MAN",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "5544988226213",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/world-man-moda-social-masculina-atacado/"
+  },
+  {
+    "id": "official-vest-zampers",
+    "name": "ZAMPER’S",
+    "mall": "vest",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://vestsul.com.br/loja/zampers-jeans-plus-size-atacado/"
+  },
+  {
+    "id": "review-master-ci-767jeans",
+    "name": "767 Jeans",
+    "mall": "master-ci",
+    "segments": [
+      "Jeans"
+    ],
+    "unit": "",
+    "phone": "5544999121719",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/"
+  },
+  {
+    "id": "review-master-ci-acessoriosmadri",
+    "name": "Acessórios Madri",
+    "mall": "master-ci",
+    "segments": [
+      "Acessórios"
+    ],
+    "unit": "",
+    "phone": "5544998720966",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/"
+  },
+  {
+    "id": "review-master-ci-acmmeias",
+    "name": "ACM Meias",
+    "mall": "master-ci",
+    "segments": [
+      "Acessórios"
+    ],
+    "unit": "",
+    "phone": "5544999977862",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/"
+  },
+  {
+    "id": "review-master-ci-alinecerkunvis",
+    "name": "Aline Cerkunvis",
+    "mall": "master-ci",
+    "segments": [
+      "Evangélica"
+    ],
+    "unit": "",
+    "phone": "554436195372",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/"
+  },
+  {
+    "id": "review-master-ci-alljeans",
+    "name": "All Jeans",
+    "mall": "master-ci",
+    "segments": [
+      "Jeans"
+    ],
+    "unit": "",
+    "phone": "5544998007094",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/"
+  },
+  {
+    "id": "review-master-ci-amoracool",
+    "name": "Amora Cool",
+    "mall": "master-ci",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "5544988260067",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/"
+  },
+  {
+    "id": "review-master-ci-bagagemobrigatoria",
+    "name": "Bagagem Obrigatória",
+    "mall": "master-ci",
+    "segments": [
+      "Jeans"
+    ],
+    "unit": "",
+    "phone": "5516997219190",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/"
+  },
+  {
+    "id": "review-master-ci-baseseth",
+    "name": "Base Seth",
+    "mall": "master-ci",
+    "segments": [
+      "Evangélica"
+    ],
+    "unit": "",
+    "phone": "5544999409564",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/"
+  },
+  {
+    "id": "review-master-ci-beeight",
+    "name": "Be Eight",
+    "mall": "master-ci",
+    "segments": [
+      "Jeans"
+    ],
+    "unit": "",
+    "phone": "5544991176222",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/"
+  },
+  {
+    "id": "review-master-ci-bebelajeans",
+    "name": "Bebela Jeans",
+    "mall": "master-ci",
+    "segments": [
+      "Jeans"
+    ],
+    "unit": "",
+    "phone": "5544998484460",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/"
+  },
+  {
+    "id": "official-master-ci-bellahcurves",
+    "name": "BELLAH CURVES",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544984629420",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/2/"
+  },
+  {
+    "id": "official-master-ci-boomerang",
+    "name": "BOOMERANG",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999068908",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/2/"
+  },
+  {
+    "id": "official-master-ci-brigida",
+    "name": "BRIGIDA",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544991563157",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/2/"
+  },
+  {
+    "id": "official-master-ci-bycarola",
+    "name": "BY CAROLA",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997167096",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/2/"
+  },
+  {
+    "id": "official-master-ci-clariet",
+    "name": "CLARIET",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544998277273",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/2/"
+  },
+  {
+    "id": "official-master-ci-cobracriada",
+    "name": "COBRA CRIADA",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999264369",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/2/"
+  },
+  {
+    "id": "cool-master",
+    "name": "Cool Hit",
+    "mall": "master-ci",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "5544999154728",
+    "instagram": "https://www.instagram.com/coolhitoficial/",
+    "website": "https://linktr.ee/coolhitoficial",
+    "source": "https://mastercianorte.com.br/lojas/page/2/"
+  },
+  {
+    "id": "official-master-ci-coracanela",
+    "name": "CORA CANELA",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999442969",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/2/"
+  },
+  {
+    "id": "official-master-ci-dicollani",
+    "name": "DICOLLANI",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997185474",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/2/"
+  },
+  {
+    "id": "official-master-ci-donacharme",
+    "name": "DONA CHARME",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544991177817",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/2/"
+  },
+  {
+    "id": "official-master-ci-drifonseca",
+    "name": "DRI FONSECA",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999685775",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/3/"
+  },
+  {
+    "id": "official-master-ci-dumene",
+    "name": "DUMENE",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999023406",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/3/"
+  },
+  {
+    "id": "official-master-ci-ellybelle",
+    "name": "ELLY BELLE",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544998538562",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/3/"
+  },
+  {
+    "id": "official-master-ci-elva",
+    "name": "ELVA",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999572208",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/3/"
+  },
+  {
+    "id": "official-master-ci-fajos",
+    "name": "FAJOS",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544988054460",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/3/"
+  },
+  {
+    "id": "official-master-ci-fascinius",
+    "name": "FASCINIUS",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999258507",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/3/"
+  },
+  {
+    "id": "official-master-ci-finamoca",
+    "name": "FINA MOÇA",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999851917",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/3/"
+  },
+  {
+    "id": "official-master-ci-francielemorezzi",
+    "name": "FRANCIELE MOREZZI",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999739185",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/3/"
+  },
+  {
+    "id": "official-master-ci-hapuk",
+    "name": "HAPUK",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997567269",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/3/"
+  },
+  {
+    "id": "official-master-ci-imperio",
+    "name": "IMPÉRIO",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544988074003",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/3/"
+  },
+  {
+    "id": "official-master-ci-janamarcal",
+    "name": "JANA MARÇAL",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544988262017",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/4/"
+  },
+  {
+    "id": "official-master-ci-karicia",
+    "name": "KARICIA",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544991055846",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/4/"
+  },
+  {
+    "id": "official-master-ci-kassiakids",
+    "name": "KASSIA KIDS",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544920011156",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/4/"
+  },
+  {
+    "id": "official-master-ci-l7",
+    "name": "L7",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999235027",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/4/"
+  },
+  {
+    "id": "official-master-ci-laessence",
+    "name": "LA ESSENCE",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997120748",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/4/"
+  },
+  {
+    "id": "official-master-ci-lafenithi",
+    "name": "LA FENITHI",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999689598",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/4/"
+  },
+  {
+    "id": "official-master-ci-lalinda",
+    "name": "LA LINDA",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544998662402",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/4/"
+  },
+  {
+    "id": "official-master-ci-laportt",
+    "name": "LA PORTT",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999270510",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/4/"
+  },
+  {
+    "id": "official-master-ci-lasaphira",
+    "name": "LA SAPHIRA",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544998274605",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/4/"
+  },
+  {
+    "id": "official-master-ci-legatarica",
+    "name": "LEGATA RICA",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999706450",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/4/"
+  },
+  {
+    "id": "official-master-ci-lekazis",
+    "name": "LEKAZIS",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999818897",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/5/"
+  },
+  {
+    "id": "official-master-ci-letsline",
+    "name": "LETS LINE",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999919648",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/5/"
+  },
+  {
+    "id": "official-master-ci-lindali",
+    "name": "LINDA LI",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997533876",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/5/"
+  },
+  {
+    "id": "official-master-ci-lislis",
+    "name": "LIS LIS",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "554484110391",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/5/"
+  },
+  {
+    "id": "official-master-ci-luplez",
+    "name": "LU PLEZ",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997246890",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/5/"
+  },
+  {
+    "id": "official-master-ci-luaencantada",
+    "name": "LUA ENCANTADA",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544998245759",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/5/"
+  },
+  {
+    "id": "official-master-ci-luckyyou",
+    "name": "LUCKY YOU",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997213360",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/5/"
+  },
+  {
+    "id": "official-master-ci-luxo",
+    "name": "LUXO",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544998839575",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/5/"
+  },
+  {
+    "id": "official-master-ci-luziafazzolli",
+    "name": "LUZIA FAZZOLLI",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544998714252",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/5/"
+  },
+  {
+    "id": "official-master-ci-magdaocchi",
+    "name": "MAGDA OCCHI",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544998075616",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/5/"
+  },
+  {
+    "id": "official-master-ci-mamo",
+    "name": "MAMÔ",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544991070301",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/6/"
+  },
+  {
+    "id": "official-master-ci-maniamodas",
+    "name": "MANIA MODAS",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997586688",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/6/"
+  },
+  {
+    "id": "official-master-ci-mariadondoca",
+    "name": "MARIA DONDOCA",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544998504550",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/6/"
+  },
+  {
+    "id": "official-master-ci-mariaflor",
+    "name": "MARIA FLOR",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544998557442",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/6/"
+  },
+  {
+    "id": "official-master-ci-mariapoa",
+    "name": "MARIAPOA",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997651117",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/6/"
+  },
+  {
+    "id": "moca-master",
+    "name": "Moça de Pano",
+    "mall": "master-ci",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "5544998589222",
+    "instagram": "",
+    "website": "https://linktr.ee/mocadepanooficial",
+    "source": "https://mastercianorte.com.br/lojas/page/6/"
+  },
+  {
+    "id": "official-master-ci-mondabelle",
+    "name": "MONDA BELLE",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999006317",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/6/"
+  },
+  {
+    "id": "official-master-ci-montaria",
+    "name": "MONTARIA",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544998466260",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/6/"
+  },
+  {
+    "id": "official-master-ci-mulhermorena",
+    "name": "MULHER MORENA",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544998125361",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/6/"
+  },
+  {
+    "id": "official-master-ci-nbloom",
+    "name": "N-BLOOM",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "554499301817",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/6/"
+  },
+  {
+    "id": "official-master-ci-namine",
+    "name": "NAMINE",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "554499301817",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/7/"
+  },
+  {
+    "id": "official-master-ci-nitidojeans",
+    "name": "NITIDO JEANS",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999730313",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/7/"
+  },
+  {
+    "id": "official-master-ci-nubia",
+    "name": "NUBIA",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999687736",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/7/"
+  },
+  {
+    "id": "official-master-ci-oimulher",
+    "name": "OI MULHER",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544998557442",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/7/"
+  },
+  {
+    "id": "official-master-ci-ottanizap",
+    "name": "OTTANIZAP",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544988139001",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/7/"
+  },
+  {
+    "id": "official-master-ci-picapau",
+    "name": "PICA PAU",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544920024157",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/7/"
+  },
+  {
+    "id": "official-master-ci-preferencialjeans",
+    "name": "PREFERENCIAL JEANS",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "554499850102",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/7/"
+  },
+  {
+    "id": "official-master-ci-purosharmy",
+    "name": "PURO SHARMY",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544998190190",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/7/"
+  },
+  {
+    "id": "official-master-ci-raiodeluz",
+    "name": "RAIO DE LUZ",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544988557405",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/7/"
+  },
+  {
+    "id": "reccorpus-master-ci",
+    "name": "Reccorpus",
+    "mall": "master-ci",
+    "segments": [
+      "Fitness",
+      "Praia"
+    ],
+    "unit": "",
+    "phone": "5544991089216",
+    "instagram": "https://www.instagram.com/reccorpus_oficial/",
+    "website": "https://linktr.ee/reccorpus_lojas",
+    "source": "https://mastercianorte.com.br/lojas/page/7/"
+  },
+  {
+    "id": "official-master-ci-remar",
+    "name": "REMAR",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999851917",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/8/"
+  },
+  {
+    "id": "official-master-ci-rhinosize",
+    "name": "RHINO SIZE",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5543984936482",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/8/"
+  },
+  {
+    "id": "official-master-ci-serranajeans",
+    "name": "SERRANA JEANS",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999225320",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/8/"
+  },
+  {
+    "id": "official-master-ci-sobrepelle",
+    "name": "SOBRE PELLE",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544997111734",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/8/"
+  },
+  {
+    "id": "official-master-ci-softbonni",
+    "name": "SOFT BONNI",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544991253203",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/8/"
+  },
+  {
+    "id": "official-master-ci-sonnovinci",
+    "name": "SONNO VINCI",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544988084886",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/8/"
+  },
+  {
+    "id": "official-master-ci-studioguapo",
+    "name": "STUDIO GUAPO",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544998683027",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/8/"
+  },
+  {
+    "id": "official-master-ci-sulkidsmarisol",
+    "name": "SUL KIDS (MARISOL)",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544984325040",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/8/"
+  },
+  {
+    "id": "official-master-ci-tatamartello",
+    "name": "TATA MARTELLO",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544988268054",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/8/"
+  },
+  {
+    "id": "official-master-ci-tuca",
+    "name": "TUCA",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544998005156",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/9/"
+  },
+  {
+    "id": "official-master-ci-usesvn",
+    "name": "USE SVN",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999062257",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/9/"
+  },
+  {
+    "id": "official-master-ci-weekend",
+    "name": "WEEKEND",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5544999412080",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/9/"
+  },
+  {
+    "id": "official-master-ci-wjacessorios",
+    "name": "WJ ACESSÓRIOS",
+    "mall": "master-ci",
+    "segments": [],
+    "unit": "",
+    "phone": "5547996111289",
+    "instagram": "",
+    "website": "",
+    "source": "https://mastercianorte.com.br/lojas/page/9/"
+  },
+  {
+    "id": "official-fashion-aghattavictoria",
+    "name": "Aghatta Victória",
+    "mall": "fashion",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-edexjeans",
+    "name": "Edex Jeans",
+    "mall": "fashion",
+    "segments": [
+      "Jeans",
+      "Feminina",
+      "Masculina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-elva",
+    "name": "Elva",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-estiloolivia",
+    "name": "Estilo Olivia",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-fbacessorios",
+    "name": "FB Acessórios",
+    "mall": "fashion",
+    "segments": [
+      "Acessórios"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-filledenin",
+    "name": "Fille Denin",
+    "mall": "fashion",
+    "segments": [
+      "Jeans",
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-finamoca",
+    "name": "Fina Moça",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-finna",
+    "name": "Finna",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-flordamoda",
+    "name": "Flor da Moda",
+    "mall": "fashion",
+    "segments": [
+      "Feminina",
+      "Plus size"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-florlinda",
+    "name": "Flor Linda",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-fortina",
+    "name": "Fortina",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-francielemorezzi",
+    "name": "Franciele Morezzi",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-glissjeans",
+    "name": "Gliss Jeans",
+    "mall": "fashion",
+    "segments": [
+      "Jeans",
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-graciaalonso",
+    "name": "Gracia Alonso",
+    "mall": "fashion",
+    "segments": [
+      "Plus size"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-imperio",
+    "name": "Império",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-iniciala",
+    "name": "Inicial A",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-insidesurfwear",
+    "name": "Inside Surf Wear",
+    "mall": "fashion",
+    "segments": [
+      "Masculina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-izuzjeans",
+    "name": "Izuz Jeans",
+    "mall": "fashion",
+    "segments": [
+      "Jeans",
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-jethagui",
+    "name": "Jethagui",
+    "mall": "fashion",
+    "segments": [
+      "Feminina",
+      "Plus size"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-kingjohn",
+    "name": "King John",
+    "mall": "fashion",
+    "segments": [
+      "Masculina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-labellejeans",
+    "name": "La Belle Jeans",
+    "mall": "fashion",
+    "segments": [
+      "Jeans",
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-lamo",
+    "name": "Lamô",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-lerizz",
+    "name": "Le'rizz",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-lilybelle",
+    "name": "Lily Belle",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-lindagplus",
+    "name": "Linda G Plus",
+    "mall": "fashion",
+    "segments": [
+      "Plus size"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-luxo",
+    "name": "Luxo",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-luziafazzolli",
+    "name": "Luzia Fazzolli",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-madu",
+    "name": "Madu",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-magdaocchi",
+    "name": "Magda Occhi",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-mamorena",
+    "name": "Mamorena",
+    "mall": "fashion",
+    "segments": [
+      "Feminina",
+      "Plus size"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-mariaflor",
+    "name": "Maria Flor",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-mariapoa",
+    "name": "Maria Poá",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-massie",
+    "name": "Massie",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-missmary",
+    "name": "Miss Mary",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-monda",
+    "name": "Monda",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-montaria",
+    "name": "Montaria",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-murau",
+    "name": "Murau",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-myr",
+    "name": "MYR",
+    "mall": "fashion",
+    "segments": [
+      "Masculina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-newsummer",
+    "name": "New Summer",
+    "mall": "fashion",
+    "segments": [
+      "Praia",
+      "Fitness"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-patrimonium",
+    "name": "Patrimonium",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-perfectway",
+    "name": "Perfect Way",
+    "mall": "fashion",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-perolararajeans",
+    "name": "Pérola Rara Jeans",
+    "mall": "fashion",
+    "segments": [
+      "Jeans",
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-pietra",
+    "name": "Pietra",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-pradela",
+    "name": "Pra Dela",
+    "mall": "fashion",
+    "segments": [
+      "Feminina",
+      "Plus size"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-raiodeluz",
+    "name": "Raio de Luz",
+    "mall": "fashion",
+    "segments": [
+      "Feminina",
+      "Plus size"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-remar",
+    "name": "Remar",
+    "mall": "fashion",
+    "segments": [
+      "Plus size"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-rgw",
+    "name": "RGW",
+    "mall": "fashion",
+    "segments": [
+      "Masculina",
+      "Feminina",
+      "Jeans"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-rodher",
+    "name": "Rodher",
+    "mall": "fashion",
+    "segments": [
+      "Plus size"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-rosamilliossi",
+    "name": "Rosa Milliossi",
+    "mall": "fashion",
+    "segments": [
+      "Feminina",
+      "Plus size"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-santissimavestimenta",
+    "name": "Santissima Vestimenta",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-savannah",
+    "name": "Savannah",
+    "mall": "fashion",
+    "segments": [
+      "Plus size"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-sejavocemesma",
+    "name": "Seja Você Mesma",
+    "mall": "fashion",
+    "segments": [
+      "Plus size"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-skenn",
+    "name": "Skenn",
+    "mall": "fashion",
+    "segments": [
+      "Jeans",
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-studioguapo",
+    "name": "Studio Guapo",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-tatalu",
+    "name": "Tatalu",
+    "mall": "fashion",
+    "segments": [
+      "Feminina",
+      "Plus size"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-tellos",
+    "name": "Tellos",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-tflow",
+    "name": "Tflow",
+    "mall": "fashion",
+    "segments": [
+      "Masculina",
+      "Jeans"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-timbore",
+    "name": "Timboré",
+    "mall": "fashion",
+    "segments": [
+      "Fitness",
+      "Praia"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-tofashion",
+    "name": "To Fashion",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-tramajeans",
+    "name": "Trama Jeans",
+    "mall": "fashion",
+    "segments": [
+      "Jeans",
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-tratto",
+    "name": "Tratto",
+    "mall": "fashion",
+    "segments": [
+      "Jeans",
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-tripjeans",
+    "name": "Trip Jeans",
+    "mall": "fashion",
+    "segments": [
+      "Jeans",
+      "Feminina",
+      "Masculina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-tucacloting",
+    "name": "Tuca Cloting",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-uzzeemacastore",
+    "name": "Uzzee Maçã Store",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-valentinaferreira",
+    "name": "Valentina Ferreira",
+    "mall": "fashion",
+    "segments": [
+      "Plus size"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-vanessaferraz",
+    "name": "Vanessa Ferraz",
+    "mall": "fashion",
+    "segments": [
+      "Feminina",
+      "Plus size"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-vanessaottoboni",
+    "name": "Vanessa Ottoboni",
+    "mall": "fashion",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-vestire",
+    "name": "Vestire",
+    "mall": "fashion",
+    "segments": [
+      "Jeans"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-villon",
+    "name": "Villon",
+    "mall": "fashion",
+    "segments": [
+      "Jeans",
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-wjacessorios",
+    "name": "WJ Acessórios",
+    "mall": "fashion",
+    "segments": [
+      "Acessórios"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-fashion-wolfgan",
+    "name": "Wolfgan",
+    "mall": "fashion",
+    "segments": [
+      "Masculina",
+      "Feminina",
+      "Jeans"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.fashioncenter.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-amo",
+    "name": "A.M.Ô",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-artedvestir",
+    "name": "Arte d'Vestir",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-averzzy",
+    "name": "Averzzy",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-blitz",
+    "name": "Blitz",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-cardium",
+    "name": "Cardium",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-charlott",
+    "name": "Charlott",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-comprometida",
+    "name": "Comprometida",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "cool-catarina",
+    "name": "Cool Hit",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "https://www.instagram.com/coolhitoficial/",
+    "website": "https://linktr.ee/coolhitoficial",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-dahui",
+    "name": "Dahui",
+    "mall": "catarina",
+    "segments": [
+      "Masculina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-difato",
+    "name": "Difato",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-dilus",
+    "name": "Dilus",
+    "mall": "catarina",
+    "segments": [
+      "Masculina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-dress7",
+    "name": "Dress7",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-emiliaferraraserinah",
+    "name": "Emília Ferrara / Serinah",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-essencialacessorios",
+    "name": "Essencial Acessórios",
+    "mall": "catarina",
+    "segments": [
+      "Acessórios"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-estratosfera",
+    "name": "Estratosfera",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-fanprustjeans",
+    "name": "Fanprust Jeans",
+    "mall": "catarina",
+    "segments": [
+      "Jeans"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-fhaipi",
+    "name": "Fhaipi",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-flordecacau",
+    "name": "Flor De Cacau",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-francilu",
+    "name": "Franci & Lu",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-lokahi",
+    "name": "Lokahi",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-lughbymonatega",
+    "name": "LUGH by Monatega",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-luleg",
+    "name": "Luleg",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-luzzoo",
+    "name": "Luzzoo",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-maradentro",
+    "name": "Maradentro",
+    "mall": "catarina",
+    "segments": [
+      "Masculina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-mariadondoca",
+    "name": "Maria Dondoca",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-mariscalbrasil",
+    "name": "Mariscal Brasil",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-mensageirodossonhos",
+    "name": "Mensageiro Dos Sonhos",
+    "mall": "catarina",
+    "segments": [
+      "Íntima"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-minhagrife",
+    "name": "MINHAGRIFE",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-minicloset",
+    "name": "Mini Closet",
+    "mall": "catarina",
+    "segments": [
+      "Infantil"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-missglamour",
+    "name": "Miss Glamour",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-murau",
+    "name": "Murau",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-nxo",
+    "name": "NXO",
+    "mall": "catarina",
+    "segments": [
+      "Jeans"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-olhodagua",
+    "name": "Olho D'água",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-plockrock",
+    "name": "Plock Rock",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-roshante",
+    "name": "Roshantê",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-saltotriplofitness",
+    "name": "Salto Triplo Fitness",
+    "mall": "catarina",
+    "segments": [
+      "Fitness"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-santasenhoritta",
+    "name": "Santa Senhoritta",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-sglum",
+    "name": "Sglum",
+    "mall": "catarina",
+    "segments": [
+      "Masculina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-sopimenta",
+    "name": "Só Pimenta",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-texwearkids",
+    "name": "TexWear Kids",
+    "mall": "catarina",
+    "segments": [
+      "Infantil"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-tlmodaintima",
+    "name": "Tl Moda Intima",
+    "mall": "catarina",
+    "segments": [
+      "Íntima"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-tripjeans",
+    "name": "Trip Jeans",
+    "mall": "catarina",
+    "segments": [
+      "Jeans"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-tucaoficial",
+    "name": "Tuca Oficial",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-vanessaferraz",
+    "name": "Vanessa Ferraz",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-vicio",
+    "name": "Vício",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-winnie",
+    "name": "Winnie",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-wjacessorios",
+    "name": "WJ Acessórios",
+    "mall": "catarina",
+    "segments": [
+      "Acessórios"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "official-catarina-xadoce",
+    "name": "Xá Doce",
+    "mall": "catarina",
+    "segments": [
+      "Feminina"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://www.catarinashopping.com.br/lojas"
+  },
+  {
+    "id": "review-master-br-amoracool",
+    "name": "Amora Cool",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/todas-nossas-marcas"
+  },
+  {
+    "id": "review-master-br-beeight",
+    "name": "Be Eight",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/todas-nossas-marcas"
+  },
+  {
+    "id": "review-master-br-catiloks",
+    "name": "Catiloks",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/todas-nossas-marcas"
+  },
+  {
+    "id": "review-master-br-coracanela",
+    "name": "Cora Canela",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/todas-nossas-marcas"
+  },
+  {
+    "id": "official-master-br-dicollani",
+    "name": "Di Collani",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/todas-nossas-marcas"
+  },
+  {
+    "id": "review-master-br-edexjeans",
+    "name": "Edex Jeans",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/todas-nossas-marcas"
+  },
+  {
+    "id": "review-master-br-emewear",
+    "name": "Eme Wear",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/todas-nossas-marcas"
+  },
+  {
+    "id": "review-master-br-janfer",
+    "name": "Janfer",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/todas-nossas-marcas"
+  },
+  {
+    "id": "review-master-br-mariaflor",
+    "name": "Maria Flor",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/todas-nossas-marcas"
+  },
+  {
+    "id": "review-master-br-mariapoa",
+    "name": "Maria Poa",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/todas-nossas-marcas"
+  },
+  {
+    "id": "review-master-br-panochik",
+    "name": "Panochik",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/todas-nossas-marcas"
+  },
+  {
+    "id": "review-master-br-poderosaplus",
+    "name": "Poderosa Plus",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/todas-nossas-marcas"
+  },
+  {
+    "id": "review-master-br-studioguapo",
+    "name": "Studio Guapo",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/todas-nossas-marcas"
+  },
+  {
+    "id": "review-master-br-vanessaottoboni",
+    "name": "Vanessa Ottoboni",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/todas-nossas-marcas"
+  },
+  {
+    "id": "review-master-br-brunacharmosa",
+    "name": "Bruna Charmosa",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/todas-nossas-marcas"
+  },
+  {
+    "id": "review-master-br-divinaforma",
+    "name": "Divina Forma",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/todas-nossas-marcas"
+  },
+  {
+    "id": "review-master-br-foruseglam",
+    "name": "For Use Glam",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/todas-nossas-marcas"
+  },
+  {
+    "id": "review-master-br-kaekos",
+    "name": "Kaekos",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/todas-nossas-marcas"
+  },
+  {
+    "id": "review-master-br-meninarebelde",
+    "name": "Menina Rebelde",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/todas-nossas-marcas"
+  },
+  {
+    "id": "review-master-br-mycris",
+    "name": "My Cris",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/todas-nossas-marcas"
+  },
+  {
+    "id": "review-master-br-negativaclariet",
+    "name": "Negativa Clariet",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/todas-nossas-marcas"
+  },
+  {
+    "id": "reccorpus-master-br",
+    "name": "Reccorpus",
+    "mall": "master-br",
+    "segments": [
+      "Fitness",
+      "Praia"
+    ],
+    "unit": "",
+    "phone": "",
+    "instagram": "https://www.instagram.com/reccorpus_oficial/",
+    "website": "https://linktr.ee/reccorpus_lojas",
+    "source": "https://masterbrusque.com.br/todas-nossas-marcas"
+  },
+  {
+    "id": "review-master-br-sfigmos",
+    "name": "Sfigmos",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/todas-nossas-marcas"
+  },
+  {
+    "id": "review-master-br-tucaclothing",
+    "name": "Tuca Clothing",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/todas-nossas-marcas"
+  },
+  {
+    "id": "review-master-br-xaplus",
+    "name": "Xá Plus",
+    "mall": "master-br",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://masterbrusque.com.br/todas-nossas-marcas"
+  },
+  {
+    "id": "official-rota-raizz",
+    "name": "Raizz",
+    "mall": "rota",
+    "segments": [],
+    "unit": "",
+    "phone": "",
+    "instagram": "",
+    "website": "",
+    "source": "https://homepage.raizz.com.br/lojas/"
+  }
+]
