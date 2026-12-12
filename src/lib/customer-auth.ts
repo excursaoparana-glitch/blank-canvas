@@ -2,7 +2,7 @@
 export const authBase=String(import.meta.env.VITE_SUPABASE_URL||"").replace(/\/$/,"");
 export const authKey=String(import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY||import.meta.env.VITE_SUPABASE_ANON_KEY||"");
 export const authConfigured=Boolean(authBase&&authKey);
-export type Session={access_token:string;expires_in?:number;user?:{id:string;email?:string}};
+export type Session={access_token:string;expires_in?:number;user?:{id:string;email?:string;user_metadata?:Record<string,unknown>}};
 export async function authRequest<T>(path:string,body?:unknown,token?:string,method="POST"):Promise<T>{
  if(!authConfigured)throw new Error("A conexão da conta ainda não foi configurada.");
  const headers:Record<string,string>={apikey:authKey,"Content-Type":"application/json"};
