@@ -1,0 +1,6 @@
+export async function smallPhoto(file:File,max=480):Promise<string>{
+ if(!["image/jpeg","image/png","image/webp"].includes(file.type)||file.size>5*1024*1024||!file.size)throw Error("Escolha uma foto JPG, PNG ou WebP de até 5 MB.");
+ const url=URL.createObjectURL(file);
+ try{const image=new Image();await new Promise<void>((resolve,reject)=>{image.onload=()=>resolve();image.onerror=()=>reject(Error("Não foi possível abrir a imagem."));image.src=url});const scale=Math.min(1,max/Math.max(image.width,image.height));const canvas=document.createElement("canvas");canvas.width=Math.max(1,Math.round(image.width*scale));canvas.height=Math.max(1,Math.round(image.height*scale));const ctx=canvas.getContext("2d");if(!ctx)throw Error("Imagem indisponível.");ctx.fillStyle="#fff";ctx.fillRect(0,0,canvas.width,canvas.height);ctx.drawImage(image,0,0,canvas.width,canvas.height);let result=canvas.toDataURL("image/jpeg",.78);if(result.length>240000)result=canvas.toDataURL("image/jpeg",.45);if(result.length>240000)throw Error("Escolha uma imagem menor.");return result}finally{URL.revokeObjectURL(url)}
+}
+export function validPhoto(value:unknown):value is string{return typeof value==="string"&&value.length<=250000&&/^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(value)}
